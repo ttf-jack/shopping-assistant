@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: shopping-assistant
+    runtime: python
+    buildCommand: ""
+    startCommand: python shopping_server.py
+    plan: free
